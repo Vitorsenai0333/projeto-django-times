@@ -1,0 +1,30 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Times</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<h1>Lista de Times</h1>
+
+<table>
+    <tr>
+        <th>Nome</th>
+        <th>Cidade</th>
+        <th>Fundação</th>
+    </tr>
+
+    {% for time in times %}
+    <tr>
+        <td>{{ time.nome }}</td>
+        <td>{{ time.cidade }}</td>
+        <td>{{ time.fundacao }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>
